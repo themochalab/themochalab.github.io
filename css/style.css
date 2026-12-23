@@ -375,7 +375,6 @@ h3 { font-size: 1.4rem; line-height: 1.2; }
   color: var(--muted);
   margin-bottom: 6px;
 }
-.latest__meta .brewed { color: var(--brown); }
 .latest a.latest__title {
   font-family: var(--serif);
   font-size: 1.16rem;
@@ -849,24 +848,6 @@ h3 { font-size: 1.4rem; line-height: 1.2; }
   margin: 10px 0 0;
 }
 
-.pub-group--brewing {
-  background: var(--card);
-  border: 1px solid var(--rule);
-  padding: 40px clamp(20px, 3vw, 40px);
-  margin-top: 40px;
-}
-.pub-group--brewing .pub-group__label h2 { font-size: clamp(1.8rem, 3vw, 2.3rem); }
-
-.brew-head { display: flex; align-items: center; gap: 12px; }
-.brew-icon { width: 34px; height: 34px; color: var(--brown); flex-shrink: 0; overflow: visible; }
-.brew-icon .steam { transform-box: fill-box; animation: steam 2.6s ease-in-out infinite; }
-.brew-icon .steam--2 { animation-delay: 1.3s; }
-@keyframes steam {
-  0%   { opacity: 0; transform: translateY(2px); }
-  40%  { opacity: 1; }
-  100% { opacity: 0; transform: translateY(-3px); }
-}
-
 .pub-item { padding-bottom: 28px; margin-bottom: 28px; border-bottom: 1px solid var(--rule); }
 .pub-item:last-child { padding-bottom: 0; margin-bottom: 0; border-bottom: 0; }
 .pub-item[hidden] { display: none; }
@@ -1172,5 +1153,4 @@ h3 { font-size: 1.4rem; line-height: 1.2; }
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
-  .brew-icon .steam { opacity: 1; }
 }
